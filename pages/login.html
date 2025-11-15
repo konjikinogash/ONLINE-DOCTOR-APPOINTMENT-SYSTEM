@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediBook - Login</title>
+  <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+  <div class="min-h-screen bg-gray-100 flex flex-col justify-center items-center p-4">
+    <div class="flex items-center space-x-3 mb-8">
+      <svg class="w-12 h-12 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+      </svg>
+      <h1 class="text-4xl font-bold text-gray-700">
+        Medi<span class="text-blue-500">Book</span>
+      </h1>
+    </div>
+
+    <div class="card w-full max-w-md">
+      <form id="authForm" class="space-y-6">
+        <h2 id="formTitle" class="text-2xl font-semibold text-center text-gray-700">Welcome Back</h2>
+        <p id="errorMsg" class="text-red-600 text-center hidden"></p>
+
+        <div id="nameGroup" class="hidden">
+          <label class="block text-sm font-medium text-gray-700">Full Name</label>
+          <input type="text" id="name" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500" placeholder="Enter your full name">
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Email Address</label>
+          <input type="email" id="email" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500" placeholder="Enter your email" required>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-700">Password</label>
+          <input type="password" id="password" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500" placeholder="Enter your password" required>
+          <p id="passwordHint" class="mt-2 text-xs text-gray-500 hidden">
+            Must be at least 8 characters and include one special character (e.g., !@#$%).
+          </p>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn-primary w-full">
+          <span id="buttonText">Login</span>
+        </button>
+
+        <p class="text-center text-sm text-gray-600">
+          <span id="toggleText">Don't have an account?</span>
+          <button type="button" id="toggleBtn" class="font-medium text-blue-500 hover:text-blue-600 ml-1">Sign up</button>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/auth.js"></script>
+</body>
+</html>
